@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Marathon Mastery Site</title>
+    <meta
+      name="description"
+      content="A responsive workshop microsite demonstrating Flexbox, Bootstrap, and JavaScript string/number fundamentals."
+    >
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff6b3d'/%3E%3Cpath d='M16 44L29 20h6l13 24h-7l-2.2-4.6H25.3L23 44zm12.3-10h7.4L32 26.3z' fill='%23fff7ef'/%3E%3C/svg%3E"
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    >
+    <link rel="stylesheet" href="./assets/css/reset.css">
+    <link rel="stylesheet" href="./assets/css/variables.css">
+    <link rel="stylesheet" href="./assets/css/layout.css">
+    <link rel="stylesheet" href="./assets/css/components.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <nav id="siteNavbar" class="navbar navbar-expand-lg fixed-top marathon-navbar" aria-label="Primary">
+      <div class="container">
+        <a class="navbar-brand" href="#top">Marathon Mastery</a>
+        <button
+          class="navbar-toggler shadow-none border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#primaryNav"
+          aria-controls="primaryNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="primaryNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="#benefits">Benefits</a></li>
+            <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+            <li class="nav-item"><a class="nav-link" href="#lab">String Lab</a></li>
+            <li class="nav-item"><a class="btn btn-sm hero-cta ms-lg-3" href="#pricing">Reserve a seat</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main id="main-content">
+      <section id="top" class="hero-section">
+        <div class="container">
+          <div class="row align-items-center gy-5">
+            <div class="col-lg-6">
+              <span class="eyebrow">Module 11-15 companion build</span>
+              <h1 class="display-title">Responsive design and JavaScript basics, packaged like a real launch page.</h1>
+              <p class="hero-copy">
+                This one-page microsite uses a custom Flexbox pricing strip, Bootstrap shell structure,
+                and a small JavaScript lab that turns strings, numbers, template literals, and random values
+                into visible UI feedback.
+              </p>
+              <div class="d-flex flex-wrap gap-3 mt-4">
+                <a class="btn hero-cta" href="#pricing">See the ticket tiers</a>
+                <a class="btn hero-ghost" href="#lab">Try the lab</a>
+              </div>
+              <div class="metric-row mt-4" aria-label="Key module concepts">
+                <div class="metric-pill">
+                  <span>Layout</span>
+                  <strong>Flexbox + media queries</strong>
+                </div>
+                <div class="metric-pill">
+                  <span>Framework</span>
+                  <strong>Bootstrap 5.3.8</strong>
+                </div>
+                <div class="metric-pill">
+                  <span>Logic</span>
+                  <strong>Strings + numbers</strong>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="hero-visual" aria-hidden="true">
+                <div class="hero-layer hero-layer-a">
+                  <span>Responsive shell</span>
+                  <strong>Framework-assisted speed</strong>
+                </div>
+                <div class="hero-layer hero-layer-b">
+                  <span>Custom panel</span>
+                  <strong>Flexbox pricing rhythm</strong>
+                </div>
+                <div class="hero-layer hero-layer-c">
+                  <span>Interactive lab</span>
+                  <strong>String-powered summaries</strong>
+                </div>
+                <div class="hero-note">
+                  <small>Built from the exact ideas in sections 11-15.</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="benefits" class="info-section section-surface">
+        <div class="container">
+          <div class="row g-4 align-items-stretch">
+            <div class="col-lg-4">
+              <article class="feature-block h-100">
+                <span class="feature-kicker">Pricing Panel DNA</span>
+                <h2>One custom component with real responsive reasoning</h2>
+                <p>The ticket tiers use handwritten Flexbox and a mobile-first media-query switch so the layout lesson stays visible.</p>
+              </article>
+            </div>
+            <div class="col-lg-4">
+              <article class="feature-block h-100">
+                <span class="feature-kicker">Bootstrap Shell</span>
+                <h2>Framework speed where it helps most</h2>
+                <p>The page structure, spacing rhythm, navbar collapse, alerts, badges, and form controls use Bootstrap instead of needless custom repetition.</p>
+              </article>
+            </div>
+            <div class="col-lg-4">
+              <article class="feature-block h-100">
+                <span class="feature-kicker">JavaScript Fundamentals</span>
+                <h2>Visible string and number transformations</h2>
+                <p>The lab takes user input, trims text, reads length, builds template literals, handles invalid numeric input, and generates a random bonus code.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="pricing-section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Flexbox pricing panel</span>
+            <h2>Choose the sprint pace that matches your learning style.</h2>
+            <p>This section is intentionally custom-built instead of relying on framework cards so the original pricing project concept remains obvious.</p>
+          </div>
+
+          <div class="pricing-track" aria-label="Ticket tiers">
+            <article class="pricing-tier">
+              <span class="tier-tag">Starter</span>
+              <h3>Solo Builder</h3>
+              <p class="tier-price">$79</p>
+              <ul class="tier-list">
+                <li>Pricing panel walkthrough notes</li>
+                <li>Bootstrap utility map</li>
+                <li>String method drills</li>
+              </ul>
+              <a class="btn tier-button" href="#lab">Preview with the lab</a>
+            </article>
+
+            <article class="pricing-tier is-featured">
+              <span class="tier-tag">Featured</span>
+              <h3>Team Relay</h3>
+              <p class="tier-price">$149</p>
+              <ul class="tier-list">
+                <li>Everything in Solo Builder</li>
+                <li>Guided debugging checklists</li>
+                <li>Project architecture workbook</li>
+              </ul>
+              <a class="btn tier-button" href="#lab">Generate your summary</a>
+            </article>
+
+            <article class="pricing-tier">
+              <span class="tier-tag">Studio</span>
+              <h3>Launch Studio</h3>
+              <p class="tier-price">$249</p>
+              <ul class="tier-list">
+                <li>Advanced review prompts</li>
+                <li>Portfolio talking points</li>
+                <li>Deployment-ready checklist</li>
+              </ul>
+              <a class="btn tier-button" href="#lab">Estimate your cost</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-surface utility-section">
+        <div class="container">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-6">
+              <span class="eyebrow">Bootstrap utility shelf</span>
+              <h2 class="section-title">Framework classes doing real work, not decorative noise.</h2>
+              <p class="section-copy">This shelf uses alerts, badges, button groups, spacing utilities, and responsive layout helpers in the same spirit as the module's Bootstrap section.</p>
+            </div>
+            <div class="col-lg-6">
+              <div class="alert alert-warning d-flex flex-wrap align-items-center justify-content-between gap-3 utility-alert" role="alert">
+                <span><strong>Workflow tip:</strong> Use Bootstrap for shells, then write custom CSS for identity.</span>
+                <span class="badge rounded-pill text-bg-dark">Module 12 in action</span>
+              </div>
+              <div class="utility-shell">
+                <div class="btn-group" role="group" aria-label="Learning mode examples">
+                  <button type="button" class="btn btn-outline-dark">Prototype</button>
+                  <button type="button" class="btn btn-outline-dark">Refine</button>
+                  <button type="button" class="btn btn-outline-dark">Polish</button>
+                </div>
+                <div class="badge-cloud">
+                  <span class="badge rounded-pill text-bg-secondary">container</span>
+                  <span class="badge rounded-pill text-bg-secondary">row</span>
+                  <span class="badge rounded-pill text-bg-secondary">col-lg-6</span>
+                  <span class="badge rounded-pill text-bg-secondary">form-control</span>
+                  <span class="badge rounded-pill text-bg-secondary">navbar</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="lab" class="lab-section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">JavaScript string + number lab</span>
+            <h2>Turn raw input into a polished workshop summary.</h2>
+            <p>Submit the form to see trimming, length, casing, template literals, numeric conversion, `NaN` protection, and random number generation become visible.</p>
+          </div>
+
+          <div class="row g-4 align-items-start">
+            <div class="col-lg-6">
+              <form id="summaryForm" class="lab-form section-surface p-4">
+                <div class="mb-3">
+                  <label class="form-label" for="teamName">Team or attendee name</label>
+                  <input class="form-control" id="teamName" name="teamName" type="text" placeholder="  Orbit Crew  " required>
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label" for="seatCount">Seat count</label>
+                  <input class="form-control" id="seatCount" name="seatCount" type="number" min="1" step="1" placeholder="3" required>
+                </div>
+
+                <div class="mb-4">
+                  <label class="form-label" for="planSelect">Choose your sprint tier</label>
+                  <select class="form-select" id="planSelect" name="planSelect">
+                    <option value="79" data-plan="Solo Builder">Solo Builder — $79</option>
+                    <option value="149" data-plan="Team Relay" selected>Team Relay — $149</option>
+                    <option value="249" data-plan="Launch Studio">Launch Studio — $249</option>
+                  </select>
+                </div>
+
+                <div id="formAlert" class="alert alert-danger d-none" role="alert"></div>
+
+                <button class="btn hero-cta w-100" type="submit">Generate workshop summary</button>
+              </form>
+            </div>
+
+            <div class="col-lg-6">
+              <article class="summary-output section-surface p-4">
+                <div class="summary-header">
+                  <span class="summary-badge" id="summaryBadge">TEAM</span>
+                  <span class="badge rounded-pill text-bg-light border" id="summaryPlan">Team Relay</span>
+                </div>
+                <h3 id="summaryTitle">Your personalized workshop preview will appear here.</h3>
+                <p id="summaryMessage" class="summary-message">
+                  Enter a name and seat count, then submit to generate a string-powered summary card.
+                </p>
+                <div class="summary-meta">
+                  <div class="summary-line">
+                    <span>Cleaned input</span>
+                    <strong id="cleanNameValue">Not generated yet</strong>
+                  </div>
+                  <div class="summary-line">
+                    <span>Character length</span>
+                    <strong id="nameLengthValue">--</strong>
+                  </div>
+                  <div class="summary-line">
+                    <span>Promo code</span>
+                    <strong id="promoCodeValue">--</strong>
+                  </div>
+                  <div class="summary-line">
+                    <span>Total cost</span>
+                    <strong id="totalCostValue">$0</strong>
+                  </div>
+                </div>
+                <div class="summary-note">
+                  <p><strong>Concept trace:</strong> <code>trim()</code>, <code>toUpperCase()</code>, <code>.length</code>, <code>slice()</code>, template literals, numeric conversion, and <code>Math.random()</code>.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-surface final-cta">
+        <div class="container">
+          <div class="row align-items-center gy-4">
+            <div class="col-lg-8">
+              <span class="eyebrow">What this project proves</span>
+              <h2 class="section-title">You can blend authored CSS, framework utilities, and first-step JavaScript without losing clarity.</h2>
+              <p class="section-copy">That is the exact skill transition this module cluster is trying to build.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a class="btn hero-cta" href="../../index.html">Back to mastery hub</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>

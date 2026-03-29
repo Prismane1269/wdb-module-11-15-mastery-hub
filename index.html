@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Module 11-15 Mastery Hub</title>
+    <meta
+      name="description"
+      content="An interactive mastery hub for Pricing Panel, Bootstrap, Museum of Candy, JavaScript basics, and strings."
+    >
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2311325c'/%3E%3Cpath d='M17 44V20h7l8 14 8-14h7v24h-6V30l-7 12h-4l-7-12v14z' fill='%23fff7ef'/%3E%3C/svg%3E"
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="./assets/css/reset.css">
+    <link rel="stylesheet" href="./assets/css/variables.css">
+    <link rel="stylesheet" href="./assets/css/layout.css">
+    <link rel="stylesheet" href="./assets/css/components.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="ambient-layer" aria-hidden="true">
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+      <div class="orb orb-c"></div>
+      <div class="grid-glow"></div>
+    </div>
+
+    <div class="site-shell">
+      <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+        <div class="sidebar-header">
+          <p class="sidebar-kicker">Curriculum Cluster</p>
+          <a class="brand-lockup" href="#hero">
+            <span class="brand-mark">M11-15</span>
+            <span class="brand-copy">
+              <strong>Mastery Hub</strong>
+              <small>Pricing, Bootstrap, and JS Foundations</small>
+            </span>
+          </a>
+          <p class="sidebar-note">
+            Transcript transformed into a guided learning system, a project plan,
+            and a finished companion build.
+          </p>
+        </div>
+
+        <div class="sidebar-tools">
+          <label class="search-wrap">
+            <span>Search topics</span>
+            <input
+              id="topicSearch"
+              class="search-input"
+              type="search"
+              placeholder="Try flexbox, NaN, navbar..."
+              autocomplete="off"
+            >
+          </label>
+          <div class="progress-block" aria-live="polite">
+            <div class="progress-copy">
+              <span>Phase progress</span>
+              <strong id="progressLabel">0% complete</strong>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav">
+          <p class="nav-label">Navigate the hub</p>
+          <ul class="nav-list" id="phaseNav"></ul>
+        </nav>
+
+        <div class="sidebar-footer">
+          <a class="secondary-link" href="./projects/marathon-mastery-site/index.html">Open companion project</a>
+          <a class="secondary-link" href="./README.md">Read local guide</a>
+        </div>
+      </aside>
+
+      <div class="main-shell">
+        <header class="mobile-bar">
+          <button class="mobile-toggle" id="mobileToggle" type="button" aria-expanded="false" aria-controls="sidebar">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span class="sr-only">Toggle navigation</span>
+          </button>
+          <a class="mobile-brand" href="#hero">Module 11-15 Mastery Hub</a>
+          <a class="mobile-project-link" href="./projects/marathon-mastery-site/index.html">Project</a>
+        </header>
+
+        <main id="main-content">
+          <section class="hero-banner" id="hero">
+            <div class="hero-copy">
+              <p class="eyebrow">Responsive CSS to JavaScript foundations</p>
+              <h1>
+                Build fluency with
+                <span>Flexbox</span>,
+                <span>Bootstrap</span>,
+                and
+                <span>core JavaScript</span>
+                through one guided marathon.
+              </h1>
+              <p class="hero-lede" id="heroLede"></p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#phase-0">Start with Phase 0</a>
+                <a class="button button-secondary" href="./projects/marathon-mastery-site/index.html">Launch companion project</a>
+              </div>
+            </div>
+
+            <div class="hero-poster" aria-hidden="true">
+              <div class="poster-stack">
+                <div class="poster-card poster-card-a">
+                  <span>Pricing Panel</span>
+                  <strong>Flex rows, hover states, mobile-to-desktop switches</strong>
+                </div>
+                <div class="poster-card poster-card-b">
+                  <span>Bootstrap</span>
+                  <strong>Containers, grids, utilities, forms, navbars, icons</strong>
+                </div>
+                <div class="poster-card poster-card-c">
+                  <span>JavaScript</span>
+                  <strong>Numbers, NaN, variables, strings, template literals</strong>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="overview-strip" id="overviewStrip" aria-label="Module highlights"></section>
+
+          <section class="meta-ribbon">
+            <div class="meta-card">
+              <span>Transcript file</span>
+              <strong>`3. MD(11-15).md`</strong>
+            </div>
+            <div class="meta-card">
+              <span>Course sections</span>
+              <strong>11 to 15</strong>
+            </div>
+            <div class="meta-card">
+              <span>Companion build</span>
+              <strong>Marathon Mastery Site</strong>
+            </div>
+          </section>
+
+          <div class="phase-sections" id="phaseSections"></div>
+        </main>
+      </div>
+    </div>
+
+    <script type="module" src="./assets/js/app.js"></script>
+  </body>
+</html>

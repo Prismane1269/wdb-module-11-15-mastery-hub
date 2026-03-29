@@ -1,0 +1,236 @@
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -10rem;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
+  background: var(--surface-dark);
+  color: white;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.navbar-brand {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  letter-spacing: -0.03em;
+}
+
+.nav-link {
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.marathon-navbar:not(.is-scrolled) .nav-link,
+.marathon-navbar:not(.is-scrolled) .navbar-brand {
+  color: var(--surface-dark);
+}
+
+.marathon-navbar.is-scrolled .navbar-brand,
+.marathon-navbar.is-scrolled .nav-link {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.9rem;
+}
+
+.display-title,
+.section-title,
+.section-heading h2 {
+  font-family: var(--font-display);
+  letter-spacing: -0.04em;
+  line-height: 0.98;
+}
+
+.display-title {
+  font-size: clamp(2.9rem, 7vw, 5rem);
+  max-width: 10ch;
+}
+
+.hero-copy,
+.section-copy,
+.section-heading p {
+  color: var(--text-muted);
+  max-width: 60ch;
+}
+
+.hero-cta,
+.tier-button {
+  background: linear-gradient(135deg, var(--accent), var(--accent-3));
+  color: var(--surface-dark);
+  border: 0;
+  border-radius: 999px;
+  font-weight: 800;
+  padding: 0.9rem 1.25rem;
+  box-shadow: 0 12px 26px rgba(255, 107, 61, 0.22);
+}
+
+.hero-ghost {
+  background: rgba(18, 35, 63, 0.06);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-weight: 800;
+  padding: 0.9rem 1.25rem;
+}
+
+.metric-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.metric-pill {
+  padding: 0.8rem 0.95rem;
+  border-radius: 1rem;
+  background: rgba(18, 35, 63, 0.06);
+  border: 1px solid var(--border);
+}
+
+.metric-pill span,
+.hero-layer span,
+.feature-kicker,
+.tier-tag {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.72rem;
+  color: var(--text-soft);
+  font-weight: 800;
+  margin-bottom: 0.25rem;
+}
+
+.hero-layer strong,
+.metric-pill strong {
+  display: block;
+}
+
+.feature-block {
+  padding: 1.4rem 1.45rem;
+}
+
+.feature-block h2 {
+  font-size: 1.35rem;
+  line-height: 1.2;
+  margin-bottom: 0.7rem;
+}
+
+.pricing-tier {
+  flex: 1;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid var(--border);
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+}
+
+.pricing-tier.is-featured {
+  background: linear-gradient(180deg, rgba(18, 35, 63, 0.96), rgba(18, 35, 63, 0.88));
+  color: rgba(255, 255, 255, 0.94);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.pricing-tier.is-featured .tier-tag,
+.pricing-tier.is-featured .tier-price,
+.pricing-tier.is-featured .tier-list li::marker {
+  color: var(--accent-3);
+}
+
+.pricing-tier h3 {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  line-height: 1;
+  margin-bottom: 0.75rem;
+}
+
+.tier-price {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+.tier-list {
+  list-style: disc;
+  text-align: left;
+  padding-left: 1.2rem;
+  color: var(--text-muted);
+  margin-bottom: 1.4rem;
+}
+
+.pricing-tier.is-featured .tier-list {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.utility-alert,
+.utility-shell,
+.summary-note {
+  border-radius: 1.15rem;
+}
+
+.utility-shell {
+  padding: 1.25rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.badge-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.summary-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.summary-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 4.4rem;
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(18, 35, 63, 0.08);
+  color: var(--surface-dark);
+  font-weight: 900;
+  letter-spacing: 0.08em;
+}
+
+.summary-output h3 {
+  font-size: 1.65rem;
+  line-height: 1.15;
+  margin-bottom: 0.85rem;
+}
+
+.summary-message {
+  color: var(--text-muted);
+}
+
+.summary-note {
+  margin-top: 1rem;
+  padding: 0.95rem 1rem;
+  background: rgba(18, 35, 63, 0.05);
+  border: 1px solid var(--border);
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+}

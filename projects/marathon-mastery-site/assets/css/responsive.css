@@ -1,0 +1,71 @@
+@media (min-width: 992px) {
+  .pricing-track {
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .pricing-tier {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .tier-button {
+    margin-top: auto;
+  }
+}
+
+@media (max-width: 991px) {
+  .hero-section,
+  .pricing-section,
+  .lab-section,
+  .section-surface {
+    padding: 5rem 0;
+  }
+
+  .hero-visual {
+    min-height: 25rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .display-title {
+    font-size: clamp(2.4rem, 12vw, 3.6rem);
+  }
+
+  .hero-visual {
+    min-height: 22rem;
+  }
+
+  .hero-layer {
+    width: calc(100% - 2rem);
+  }
+
+  .hero-layer-a {
+    top: 1rem;
+    left: 1rem;
+  }
+
+  .hero-layer-b {
+    top: 7rem;
+    right: 1rem;
+  }
+
+  .hero-layer-c {
+    bottom: 3.5rem;
+    left: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
